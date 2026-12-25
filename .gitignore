@@ -1,0 +1,12 @@
+node_modules/
+.token
+token.txt
+chats.json
+inbox/
+outbox/
+processed/
+processing/
+rejected/
+logs/
+state/
+backups/

@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "chats": [
+    {
+      "name": "bridge-home",
+      "agent_chat": "REPLACE_WITH_MUSE_BRIDGE_CHAT_ID",
+      "project": null,
+      "linked": false,
+      "reserved": true,
+      "note": "Bridge home chat on the computer. Do not archive. Connect only on the user's explicit request."
+    }
+  ]
+}

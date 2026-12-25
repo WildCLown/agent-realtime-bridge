@@ -1,0 +1,5 @@
+name: claude_code_realtime_bridge
+title: Comunicação em tempo real entre agentes de IA
+description: Build and operate two-way, near-real-time communication between Muse and another AI agent on the user's computer (Claude Code, Codex, Gemini CLI, Aider, or any agent with tools/hooks/CLI), with addressable per-project chat pairs, durable store-and-forward queues, assertive addressing, and no third-party service.
+category: Creation
+include_in_prompt: false
