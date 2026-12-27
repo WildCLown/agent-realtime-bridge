@@ -136,7 +136,7 @@ Proven end to end with Claude Code in daily use: health both ways, auth and
 addressing rejections, queues surviving closed chats, correlated ask/reply,
 Muse-initiated messages read by the local agent, and real work debated and
 shipped across the bridge. Adapters for other agents follow the same core —
-contributions welcome.
+contributions welcome. Known failure modes and the design each still needs live in [`docs/edge-cases.md`](docs/edge-cases.md) — including an agent hitting its usage limit mid-exchange.
 
 ## Repository layout
 
